@@ -1,0 +1,35 @@
+# input_conv: 16 weights + 16 biases (toplam 32 değer)
+# Q1.23 quantization, scale=0.5
+# RTL'de bu conv'un ÇIKIŞINI <<1 ile yeniden ölçekle
+bc8a0a
+28b346
+3edf89
+c07e0b
+ddf32c
+c49810
+d81bbb
+51bb1a
+d2e77d
+2b10b9
+bbeec2
+d845da
+31c94a
+d161c0
+2e788e
+e73457
+e0e0e1
+13d1b3
+01e26d
+04f298
+0fb7e9
+2dcd3d
+e0a59d
+3c1969
+f3e302
+25e204
+d237c2
+21bace
+df1424
+27e681
+df79e9
+274897
